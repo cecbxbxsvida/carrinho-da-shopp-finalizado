@@ -1,0 +1,13 @@
+{
+  "name": "carrinho-shopee",
+  "version": "1.0.0",
+  "description": "criar um carrinho de compras baseado no carrinho de compras \r da shopee, aonde o carrinho armazene itens e faça o calculo de \r sub-itens automaticamente",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
